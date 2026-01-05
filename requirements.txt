@@ -8,7 +8,7 @@ fastapi
 uvicorn
 sse_starlette
 bs4
-pypdf
+PyPDF2
 chromadb
 faiss-cpu
 groq
@@ -21,3 +21,5 @@ langchainhub
 sentence_transformers
 PyPDF2
 langchain-objectbox
+langchain-google-genai
+langchain
